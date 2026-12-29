@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Study Stopwatch</string>
+    <string name="subtitle">Focus anywhere with a floating timer</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Reset</string>
+    <string name="show_floating">Show Floating Timer</string>
+    <string name="hide_floating">Hide Floating Timer</string>
+    <string name="hide_overlay_short">Close</string>
+    <string name="status_running">Focusing…</string>
+    <string name="status_paused">Paused</string>
+    <string name="daily_total_format">Today: %1$s</string>
+    <string name="permission_title">Overlay Permission Needed</string>
+    <string name="permission_desc">Allow "Display over other apps" so the stopwatch can float on top of your study apps, PDFs, or videos.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="grant_overlay_toast">Enable "Display over other apps" for Study Stopwatch</string>
+    <string name="notification_channel_name">Floating Stopwatch</string>
+    <string name="notification_channel_desc">Keeps the floating study stopwatch active over other apps</string>
+    <string name="notification_running">Study timer is running</string>
+    <string name="notification_paused">Study timer is paused</string>
+    <string name="tip_text">Drag the floating pill anywhere on screen. Tap the timer to return here.</string>
+</resources>
